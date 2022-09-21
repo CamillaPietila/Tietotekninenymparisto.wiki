@@ -7,8 +7,8 @@
 * Education
  -> Suunnattu oppilaitoksille Enterprise version tilalle)
 * Mobile
-* Puhelimet, tabletit
-* Windows 10 LTSB
+ -> Puhelimet, tabletit
+#  Windows 10 LTSB
 * Professional
 * Enterprise
  -> Vain sopimusasiakkaat
