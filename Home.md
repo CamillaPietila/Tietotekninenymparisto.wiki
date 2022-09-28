@@ -35,6 +35,31 @@ Group Policy, LogoScripts
 
  
 
-** Tunnukset ** 
+**Tunnukset**
 
 Miten tehdään, mitä tietoja syötetään 
+
+## Työaseman-hallinta
+** Laite-standardointi?
+- BYOD ( Bring your own device)
+
+** Asennus-standardointi
+- KJ samalla tavalla
+- Sovellukset samalla tavalla
+- Perus-työasema "malli"
+
+## KJ-asetukset valmiiksi määritelty
+- Tulostusajurit
+- Pyritään siihen että kaikilla koneilla sama versio.
+
+## Käyttäjä-asetus standardi
+- Mietitään, mitkä asetukset olisi hyvä olla kaikilla käyttäjillä samalla tavalla.
+- Selaimen kotisivu, login-ilmotukset
+- Office-sovellukset
+- Office-mallipohjat?
+
+## Group Policy
+- AD-yhteys, DNS-tiedot oikein
+- Kohdistettu
+- Yleis työasema ja käyttäjä policy + erikois-policyt
+- Käyttöön Winsdows 2000, aikasemmin käytössä nimellä system policy, Win 95 / NT 4
