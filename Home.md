@@ -13,7 +13,7 @@ This PC > Local Disk (C: ) Windows > SYSLOV > SYSLOV >FIRMA.INTRA > scripts
 
 # Standartointi
 
-# Laitteisto
+### Laitteisto
 
 Pyritään siihen, että vain yhden valmistajan ongelmia. 
 Laitteistoajurien hallinta helpompaa 
