@@ -2,7 +2,7 @@ Käyttöjärjestelmä
  - W11
 
 Paikalliset sovellukset
- - O365
+ - MS365
  - Teams
  - VMware
 ------
