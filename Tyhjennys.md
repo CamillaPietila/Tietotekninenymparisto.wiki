@@ -1,5 +1,16 @@
 Käyttöjärjestelmä
+ - W11
+
 Paikalliset sovellukset
+ - O365
+ - Teams
+ - VMware
+------
+ - Selain : Chrome, Firefox
+ - Putty, notepad++
+ - Winrar
+ - OBS Studio
+------
  - F-secure
  - SCCM Client
 
