@@ -22,28 +22,28 @@ Firware hallinta + BIOS/UEFI
 Koneen käyttöikä 3-5 vuotta, takuu 
 Ostetaanko/liisataanko 
 
-** Asennukset **
+### Asennukset
 
 Työasema, käyttöjärjestelmä + ohjelmisto 
 Lisenssit (kotikäyttö/työkäyttö/palvelukäyttö) 
 Lisenssi-kirjanpito 
 
-** "Käyttöliittymä" **
+### Käyttöliittymä
 
 Group Policy, LogoScripts 
 * " Kone joka aamu samanlainen" sammutuksen jälkeen 
 
  
 
-**Tunnukset**
+### Tunnukset
 
 Miten tehdään, mitä tietoja syötetään 
 
-## Työaseman-hallinta
-** Laite-standardointi?
+**Työaseman-hallinta**
+ Laite-standardointi?
 - BYOD ( Bring your own device)
 
-** Asennus-standardointi
+**Asennus-standardointi**
 - KJ samalla tavalla
 - Sovellukset samalla tavalla
 - Perus-työasema "malli"
