@@ -1,0 +1,10 @@
+Käyttöjärjestelmä
+Paikalliset sovellukset
+ - F-secure
+ - SCCM Client
+
+**Disk Cleanup**
+
+Control Panel > System and Security > Allow remore access > Advanced > User Profiles > Settings.
+
+![Screenshot from 2022-11-16 12-57-49](https://user-images.githubusercontent.com/111054188/202162807-fdf35652-89a9-45a2-ac34-0b800bc4856e.png)
